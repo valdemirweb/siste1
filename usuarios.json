@@ -1,0 +1,61 @@
+{
+    "be25eeef6731348f3fba1037d8a47eb0": {
+        "nome": "VALDEMIR TAVARES",
+        "email": "admin@equipevt.xyz",
+        "senha": "admin102030",
+        "data": "16\/02\/2026 14:03:47",
+        "status": "Pendente"
+    },
+    "c21b53485ad4c1d07446f5828c1e61c2": {
+        "nome": "KING PHASE 9",
+        "email": "admin@equipevt.xyz",
+        "senha": "admin102030",
+        "data": "16\/02\/2026 14:14:11",
+        "status": "Pendente",
+        "token": "c21b53485ad4c1d07446f5828c1e61c2",
+        "expira": 1771247951
+    },
+    "be9e7187fb1632863aaf6422bdb51a46": {
+        "nome": "KING PHASE 9",
+        "email": "admin@equipevt.xyz",
+        "senha": "admin102030",
+        "data": "16\/02\/2026 14:14:21",
+        "status": "Ativo",
+        "token": "be9e7187fb1632863aaf6422bdb51a46",
+        "expira": 1771247961
+    },
+    "32208fbe4dcb2f6c821d719a12d14b72": {
+        "nome": "KING PHASE 9",
+        "email": "admin@equipevt.xyz",
+        "senha": "admin102030",
+        "data": "16\/02\/2026 14:16:20",
+        "status": "Ativo",
+        "token": "32208fbe4dcb2f6c821d719a12d14b72",
+        "expira": 1771248080
+    },
+    "43005c989a6926db1c602f3ef77938fd": {
+        "nome": "kaioo roblok",
+        "email": "teste@email.com",
+        "senha": "123456",
+        "data": "16\/02\/2026 14:19:27",
+        "status": "Pendente",
+        "token": "43005c989a6926db1c602f3ef77938fd",
+        "expira": 1771248267
+    },
+    "8ae65f4dbe8043c13f4f2adbab0a86fb": {
+        "nome": "kaua lucas",
+        "email": "valdemirtf@live258.com",
+        "senha": "123456789",
+        "data": "16\/02\/2026 14:22:26",
+        "status": "Ativo",
+        "token": "8ae65f4dbe8043c13f4f2adbab0a86fb"
+    },
+    "44f344a27dc5cdc35cc0e34a3fec9312": {
+        "nome": "valdemirtavares2@gmail.com",
+        "email": "valdemirtavares2@gmail.com",
+        "senha": "adm8n102030#",
+        "data": "16\/02\/2026 15:23:03",
+        "status": "Ativo",
+        "token": "44f344a27dc5cdc35cc0e34a3fec9312"
+    }
+}

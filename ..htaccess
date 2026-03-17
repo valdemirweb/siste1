@@ -1,0 +1,5 @@
+RewriteEngine on
+# Permite acesso apenas se o Referer for o seu domínio
+RewriteCond %{HTTP_REFERER} !^https?://(www\.)?tv\.streamaovivo\.shop [NC]
+# Bloqueia extensões comuns de IPTV em outros players
+RewriteRule \.(m3u8|mp4|ts|mkv|avi)$ - [F,NC,L]
